@@ -1,0 +1,25 @@
+# A sintaxe estendida do Markdown
+
+## Tabelas
+
+Número | Nome | Código Postal | Localidade
+------: | :---- | :-------------: | ----------
+1231   | João | 8000-000      | Faro
+3649  | António | 8100-000   | Loulé
+
+## Emojis
+
+escrevendo o nome do emoji entre : 
+
+* :thumbsup:
+* :smile:
+
+## Lista de tarefas
+
+é uma lista não ordenada, mas com [] antes do texto
+
+- [ ] preparar a aula de git avançado
+- [ ] preparar as preguntas para frequência
+- [x] lançar o sumário da aula passada.
+
+

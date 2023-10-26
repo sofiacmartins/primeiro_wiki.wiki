@@ -24,15 +24,15 @@ escrevendo o nome do emoji entre :
 
 ## Alertas do Github
 
-> [NOTE]
+> [!NOTE]
 > Uma nota de texto
 
-> [IMPORTANT]
+> [!IMPORTANT]
 > Uma nota importante
 
-> [WARNING]
+> [!WARNING]
 > Uma nota de aviso
 
-[Ligação à pagina da Sintaxe básica]()
+[Ligação à pagina da Sintaxe básica](Sintaxe-b)
 
 

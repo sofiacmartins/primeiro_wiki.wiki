@@ -32,3 +32,7 @@ escrevendo o nome do emoji entre :
 
 > [WARNING]
 > Uma nota de aviso
+
+[Ligação à pagina da Sintaxe básica]()
+
+

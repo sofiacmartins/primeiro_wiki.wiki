@@ -86,3 +86,5 @@ Imagens é como se fossem links, para com um ! no inicio
 ![Estudar onde é bom viver](https://ualg.pt/sites/default/files/inline-images/estudar_3.png)
 
 
+
+

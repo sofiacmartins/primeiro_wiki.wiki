@@ -22,4 +22,13 @@ escrevendo o nome do emoji entre :
 - [ ] preparar as preguntas para frequência
 - [x] lançar o sumário da aula passada.
 
+## Alertas do Github
 
+> [NOTE]
+> Uma nota de texto
+
+> [IMPORTANT]
+> Uma nota importante
+
+> [WARNING]
+> Uma nota de aviso

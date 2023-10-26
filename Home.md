@@ -1,4 +1,4 @@
-# A sintaxe básica do Makdown
+# A sintaxe básica do Markdown
 
 Acima está um titulo de nível 1 (criado utilizando um #)
 

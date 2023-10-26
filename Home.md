@@ -35,4 +35,40 @@ pode-se "misturar" símbolos diferentes na mesma lista, mas o mais "comum" é us
 2. Batatas
 3. Ovos
    1. Cozidos
-   2. Cruz
+   2. Crus
+
+
+## Formatação
+
+* _itálico_, escrevendo o texto entre dois _
+* **negrito**, escrever o texto entre dois **
+* ~~rasurado, escrever o texto entre dois ~~
+* ``fonte monoespaçada``
+
+## Citação de texto
+
+> To be or not to be
+>
+> -- William Shakespear
+
+## Código
+
+Caso queiram escrever um "bocado" na mesma linha `print("Hello World!")`.
+
+Se for necessário uma listagem de código, deve-se usar três
+
+```python
+if _name_ == '_main_':
+   print("Hello World!")
+```
+
+## Links
+
+* [UAlg] (https://ualg.pt)
+* Um link para o ficheiro [README](../blob/main/README.md) no mesmo repositório
+
+
+
+
+
+
